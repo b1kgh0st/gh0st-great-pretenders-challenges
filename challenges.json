@@ -4,39 +4,34 @@
     "name": "Easy",
     "slide": "After “What is a Pretender”",
     "operation": "From Base64",
-    "encoded": "WW91ciBMaW5rZWRJbiBpcyBhIGNvc3R1bWUu",
-    "solution": "Your LinkedIn is a costume."
+    "encoded": "WW91ciBMaW5rZWRJbiBpcyBhIGNvc3R1bWUu"
   },
   {
     "level": 2,
     "name": "Medium",
     "slide": "After Technical Red Flags",
     "operation": "ROT13",
-    "encoded": "Gur ivehf vf abg gur ceboyrz. Lbh ner.",
-    "solution": "The virus is not the problem. You are."
+    "encoded": "Gur ivehf vf abg gur ceboyrz. Lbh ner."
   },
   {
     "level": 3,
     "name": "Harder",
     "slide": "After Vendor Reality",
     "operation": "From Base64",
-    "encoded": "VGhpcyBib3ggZG9lcyBub3QgaHVudC4gSXQganVzdCBiZWxscy4=",
-    "solution": "This box does not hunt. It just bells."
+    "encoded": "VGhpcyBib3ggZG9lcyBub3QgaHVudC4gSXQganVzdCBiZWxscy4="
   },
   {
     "level": 4,
     "name": "Cert Diss",
     "slide": "After Certification section",
     "operation": "From Hex",
-    "encoded": "596f7572206365727420697320612070617274696369706174696f6e2074726f70687920666f722070656f706c6520616672616964206f66206c6f67732e",
-    "solution": "Your cert is a participation trophy for people afraid of logs."
+    "encoded": "596f7572206365727420697320612070617274696369706174696f6e2074726f70687920666f722070656f706c6520616672616964206f66206c6f67732e"
   },
   {
     "level": 5,
     "name": "Final",
     "slide": "Before close",
     "operation": "From Base64",
-    "encoded": "SSByb2FzdGVkIGhhbGYgdGhlIHJvb20gYW5kIHRoZSBvdGhlciBoYWxmIGlzIHN0aWxsIGNoZWNraW5nIGlmIHRoZWlyIGNlcnQgaXMgcmVhbC4gQm90aCBvZiB5YWxsIG5lZWQgdGhlcmFweSBhbmQgYSBwYWNrZXQgY2FwdHVyZS4=",
-    "solution": "I roasted half the room and the other half is still checking if their cert is real. Both of yall need therapy and a packet capture."
+    "encoded": "SSByb2FzdGVkIGhhbGYgdGhlIHJvb20gYW5kIHRoZSBvdGhlciBoYWxmIGlzIHN0aWxsIGNoZWNraW5nIGlmIHRoZWlyIGNlcnQgaXMgcmVhbC4gQm90aCBvZiB5YWxsIG5lZWQgdGhlcmFweSBhbmQgYSBwYWNrZXQgY2FwdHVyZS4="
   }
 ]
