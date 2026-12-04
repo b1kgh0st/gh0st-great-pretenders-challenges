@@ -1,0 +1,29 @@
+Level 1 — Easy
+Slide: After “What is a Pretender”
+Operation: From Base64
+Encoded: WW91ciBMaW5rZWRJbiBpcyBhIGNvc3R1bWUu
+Solution: Your LinkedIn is a costume.
+
+Level 2 — Medium
+Slide: After Technical Red Flags
+Operation: ROT13
+Encoded: Gur ivehf vf abg gur ceboyrz. Lbh ner.
+Solution: The virus is not the problem. You are.
+
+Level 3 — Harder
+Slide: After Vendor Reality
+Operation: From Base64
+Encoded: VGhpcyBib3ggZG9lcyBub3QgaHVudC4gSXQganVzdCBiZWxscy4=
+Solution: This box does not hunt. It just bells.
+
+Level 4 — Cert Diss
+Slide: After Certification section
+Operation: From Hex
+Encoded: 596f7572206365727420697320612070617274696369706174696f6e2074726f70687920666f722070656f706c6520616672616964206f66206c6f67732e
+Solution: Your cert is a participation trophy for people afraid of logs.
+
+Level 5 — Final
+Slide: Before close
+Operation: From Base64
+Encoded: SSByb2FzdGVkIGhhbGYgdGhlIHJvb20gYW5kIHRoZSBvdGhlciBoYWxmIGlzIHN0aWxsIGNoZWNraW5nIGlmIHRoZWlyIGNlcnQgaXMgcmVhbC4gQm90aCBvZiB5YWxsIG5lZWQgdGhlcmFweSBhbmQgYSBwYWNrZXQgY2FwdHVyZS4=
+Solution: I roasted half the room and the other half is still checking if their cert is real. Both of yall need therapy and a packet capture.
